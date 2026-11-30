@@ -89,7 +89,7 @@ class LargeModelRuntimeEngine:
                 "num_gpu": num_gpu,         # Trick 3: CPU/GPU layer split
                 "temperature": 0.2
             },
-            " beyond_capacity_plans": {
+            "beyond_capacity_plans": {
                 "14B_on_16GB_PC": {
                     "target_model": "qwen2.5:14b-instruct-q2_K (or q3_K_S)",
                     "uncompressed_fp16_size_gb": 28.5,

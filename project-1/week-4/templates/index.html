@@ -8056,7 +8056,7 @@ User Question: ${text}`;
                     hwSpecs.totalRam = ram.total_gb || 16.0;
                     hwSpecs.usableFreeRam = ram.available_gb || 6.5;
                     hwSpecs.memoryClass = `${ram.total_gb} GB Total`;
-                    hwSpecs.memorySub = `${ram.available_gb} GB Free(${ram.percent_used} % used)`;
+                    hwSpecs.memorySub = `${ram.available_gb} GB Free (${ram.percent_used}% used)`;
 
                     // GPU
                     const gpu = data.gpu || {};
